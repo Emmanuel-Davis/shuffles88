@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create account · Shuffles.88</title><link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/app.js" defer></script><script src="/js/register.js" defer></script>
+</head><body data-page="register"><header id="chrome-top"></header>
+<main class="wrap narrow pad"><h1>Create your account</h1><p class="lead">Join Shuffles.88 as a member. We will email you a link to verify your address before your account is active.</p>
+<form id="f" class="card"><label>Full name<input name="full_name" required autocomplete="name"></label><label>Email address<input name="email" type="email" required autocomplete="email"></label><label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+<label>Date of birth<input name="dob" id="dob" type="date" required></label><label>Profile picture<input id="photo" name="picture" type="file" accept="image/*" required></label><img id="preview" class="avatar big" hidden alt="Your profile picture preview">
+<label>Password (8+ characters)<input name="password" type="password" minlength="8" required autocomplete="new-password"></label>
+<label class="check"><input type="checkbox" id="consent" required><span>I agree to how Shuffles.88 collects, uses and protects my personal information.</span></label>
+<p id="msg" role="alert" class="msg"></p><p><button class="btn" type="submit">Create account</button></p><p class="muted">Already a member? <a href="/login.html">Log in</a></p></form></main>
+<footer id="chrome-foot"></footer></body></html>

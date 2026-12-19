@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset password · Shuffles.88</title><link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/app.js" defer></script><script src="/js/forgot.js" defer></script>
+</head><body data-page="forgot"><header id="chrome-top"></header>
+<main class="wrap narrow pad"><h1>Reset your password</h1><form id="ask" class="card"><label>Email address<input id="email" type="email" required autocomplete="email"></label><p><button class="btn" type="submit">Send reset link</button></p></form>
+<form id="reset" class="card" hidden><label>New password (8+ characters)<input id="pw" type="password" minlength="8" required autocomplete="new-password"></label><p><button class="btn" type="submit">Change password</button></p></form>
+<p id="msg" role="alert" class="msg"></p><p id="login" hidden><a class="btn" href="/login.html">Log in</a></p></main>
+<footer id="chrome-foot"></footer></body></html>
