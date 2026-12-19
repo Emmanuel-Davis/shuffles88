@@ -279,7 +279,7 @@ if (env.ADMIN_EMAIL && env.ADMIN_PASSWORD && !get("SELECT id FROM users WHERE ro
   run('UPDATE users SET member_id=? WHERE id=?', 'SH88-' + String(r.lastInsertRowid).padStart(4, '0'), r.lastInsertRowid);
 }
 if (require.main === module) {
-  const port = env.PORT || 3000; app.listen(port, () => console.log('Shuffles.88 API on :' + port));
+  const port = env.PORT || 3000; app.listen(port, () => console.log('Shuffles.88 API on :' + `http://localhost:${port}`));
   const tick = () => { jobs.runAll().catch(e => console.error('jobs failed', e)); try { backup.auto(); privacy.auto(); } catch (e) { console.error('backup or clean-up failed', e); } }; setTimeout(tick, 10000); setInterval(tick, 36e5); // checks hourly
 }
 module.exports = { app, db, outbox, jobs, backup, privacy };
